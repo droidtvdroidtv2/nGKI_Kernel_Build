@@ -131,10 +131,9 @@ runs:
                 KERNELSU_NAME="KernelSU"
                 KERNELSU_ORIGIN_BRANCH="main"
                 if [[ "${{ env.SUSFS_ENABLE }}" == "true" ]]; then
-                    echo "[-] ${{ env.KERNELSU_AUTO_FORK }} doesn't support SUSFS! "
-                    false
+                    KERNELSU_BRANCH="xx"
                 else
-                    KERNELSU_BRANCH="main"
+                    KERNELSU_BRANCH="xx^1"
                 fi
 
             elif [[ "${{ env.KERNELSU_AUTO_FORK }}" == "sukisu" ]]; then
