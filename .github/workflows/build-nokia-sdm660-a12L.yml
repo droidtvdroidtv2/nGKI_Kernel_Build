@@ -15,7 +15,7 @@ env:
   KERNEL_SOURCE : "https://github.com/PotatoDevices/kernel_nokia_sdm660.git"
   KERNEL_BRANCH : "frico-release"
 
-  CLANG_SOURCE : "https://github.com/bachnxuan/aosp_clang_mirror/releases/download/clang-r639965-17033917/clang-r639965.tar.gz"
+  CLANG_SOURCE : "https://github.com/LineageOS/android_prebuilts_clang_kernel_linux-x86_clang-r416183b"
   CLANG_BRANCH : "lineage-20.0"
 
   GCC_GNU : false
